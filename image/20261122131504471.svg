@@ -1,0 +1,125 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 34 768 264" role="img" lang="zh-CN" aria-labelledby="archify-diagram-title archify-diagram-description" data-preset="classic" data-quality-profile="showcase" width="768" height="264">
+        <title id="archify-diagram-title">骨髓细胞错标检测方法流程</title>
+        <desc id="archify-diagram-description">Munich 图像去重分区后，在主审计池开展受控翻标评估及未翻标对照。</desc>
+        <!-- Definitions -->
+        <rect x="0" y="34" width="768" height="264" fill="#f8fafc"/><!-- Background Grid -->
+        <!-- Swimlanes -->
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-0" x="40" y="52" width="712" height="104" rx="10" class="c-lane" stroke-width="1" fill="rgb(248, 250, 252)" fill-opacity="0.65" stroke="#cbd5e1" stroke-dasharray="6,6"/>
+        <text x="54" y="74" class="t-dim" font-size="12" font-weight="600" fill="#334155" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">受控翻标实验</text>
+
+        <rect data-graph-role="structural-frame" data-composition-frame-kind="lane" data-composition-frame-id="lane-1" x="40" y="176" width="712" height="104" rx="10" class="c-lane" stroke-width="1" fill="rgb(248, 250, 252)" fill-opacity="0.65" stroke="#cbd5e1" stroke-dasharray="6,6"/>
+        <text x="54" y="198" class="t-dim" font-size="12" font-weight="600" fill="#334155" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">未翻标对照</text>
+
+        <!-- Phase headers -->
+
+
+        <!-- Workflow groups -->
+
+
+        <!-- Edge paths -->
+        <path data-edge-from="queue_composition" data-edge-to="disagreement" data-edge-key="0" data-composition-points="620,243;648,243" d="M 620 243 L 648 243" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="648,243 641,246.5 641,239.5"/><path data-edge-from="unperturbed_scores" data-edge-to="queue_composition" data-edge-key="1" data-composition-points="500,243;528,243" d="M 500 243 L 528 243" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="528,243 521,246.5 521,239.5"/><path data-edge-from="unperturbed" data-edge-to="unperturbed_scores" data-edge-key="2" data-composition-points="380,243;408,243" d="M 380 243 L 408 243" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="408,243 401,246.5 401,239.5"/><path data-edge-from="inject" data-edge-to="predict" data-edge-key="3" data-composition-points="380,119;408,119" d="M 380 119 L 408 119" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="408,119 401,122.5 401,115.5"/><path data-edge-from="predict" data-edge-to="rank" data-edge-key="4" data-composition-points="500,119;528,119" d="M 500 119 L 528 119" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="528,119 521,122.5 521,115.5"/><path data-edge-from="rank" data-edge-to="metrics" data-edge-key="5" data-composition-points="620,119;648,119" d="M 620 119 L 648 119" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="648,119 641,122.5 641,115.5"/><path data-edge-from="source" data-edge-to="split" data-edge-key="6" data-composition-points="140,119;168,119" d="M 140 119 L 168 119" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+        <polygon fill="#64748b" points="168,119 161,122.5 161,115.5"/><path data-edge-from="split" data-edge-to="unperturbed" data-edge-key="7" data-composition-points="214,145;214,243;288,243" d="M 214 145 L 214 243 L 288 243" class="a-dashed" stroke-width="1.5" fill="none" stroke="#7c3aed" stroke-dasharray="4,4"/>
+        <polygon fill="#7c3aed" points="288,243 281,246.5 281,239.5"/><path data-edge-from="split" data-edge-to="inject" data-edge-key="8" data-composition-points="260,119;288,119" d="M 260 119 L 288 119" class="a-default" stroke-width="1.5" fill="none" stroke="#64748b"/>
+
+        <polygon fill="#64748b" points="288,119 281,122.5 281,115.5"/><!-- Nodes -->
+        <g id="node-source" data-node-id="source" data-node-label="Munich 七类" tabindex="0" role="button" aria-label="聚焦Munich 七类，单细胞图与发布标签, 受控翻标实验" aria-pressed="false" data-node-kind="database" data-node-sublabel="单细胞图与发布标签" data-node-context="受控翻标实验">
+          <title>Munich 七类 · 单细胞图与发布标签 · 受控翻标实验</title>
+          <rect x="48" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="48" y="93" width="92" height="52" rx="6" class="c-database" stroke-width="1.5" fill="rgb(167, 139, 250)" fill-opacity="0.2" stroke="#7c3aed"/>
+          <text data-node-label="" data-detail-anchor="" x="94" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">Munich 七类</text>
+          <text data-detail="context" x="94" y="131" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">单细胞图与发布标签</text>
+        </g>
+
+        <g id="node-split" data-node-id="split" data-node-label="去重与分区" tabindex="0" role="button" aria-label="聚焦去重与分区，同簇图像同区同折, 受控翻标实验" aria-pressed="false" data-node-kind="security" data-node-sublabel="同簇图像同区同折" data-node-context="受控翻标实验">
+          <title>去重与分区 · 同簇图像同区同折 · 受控翻标实验</title>
+          <rect x="168" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="168" y="93" width="92" height="52" rx="6" class="c-security" stroke-width="1.5" fill="rgb(251, 113, 133)" fill-opacity="0.15" stroke="#e11d48"/>
+          <text data-node-label="" data-detail-anchor="" x="214" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">去重与分区</text>
+          <text data-detail="context" x="214" y="131" class="t-muted" font-size="8" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">同簇图像同区同折</text>
+        </g>
+
+        <g id="node-inject" data-node-id="inject" data-node-label="构造模拟错标" tabindex="0" role="button" aria-label="聚焦构造模拟错标，单独保存翻标记录, 受控翻标实验" aria-pressed="false" data-node-kind="backend" data-node-sublabel="单独保存翻标记录" data-node-context="受控翻标实验">
+          <title>构造模拟错标 · 单独保存翻标记录 · 受控翻标实验</title>
+          <rect x="288" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="288" y="93" width="92" height="52" rx="6" class="c-backend" stroke-width="1.5" fill="rgb(52, 211, 153)" fill-opacity="0.18" stroke="#059669"/>
+          <text data-node-label="" data-detail-anchor="" x="334" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">构造模拟错标</text>
+          <text data-detail="context" x="334" y="131" class="t-muted" font-size="8" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">单独保存翻标记录</text>
+        </g>
+
+        <g id="node-predict" data-node-id="predict" data-node-label="生成折外预测" tabindex="0" role="button" aria-label="聚焦生成折外预测，冻结特征与轻量分类, 受控翻标实验" aria-pressed="false" data-node-kind="backend" data-node-sublabel="冻结特征与轻量分类" data-node-context="受控翻标实验">
+          <title>生成折外预测 · 冻结特征与轻量分类 · 受控翻标实验</title>
+          <rect x="408" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="408" y="93" width="92" height="52" rx="6" class="c-backend" stroke-width="1.5" fill="rgb(52, 211, 153)" fill-opacity="0.18" stroke="#059669"/>
+          <text data-node-label="" data-detail-anchor="" x="454" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">生成折外预测</text>
+          <text data-detail="context" x="454" y="131" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">冻结特征与轻量分类</text>
+        </g>
+
+        <g id="node-rank" data-node-id="rank" data-node-label="同预算排序" tabindex="0" role="button" aria-label="聚焦同预算排序，类别调整与分期先验, 受控翻标实验" aria-pressed="false" data-node-kind="backend" data-node-sublabel="类别调整与分期先验" data-node-context="受控翻标实验">
+          <title>同预算排序 · 类别调整与分期先验 · 受控翻标实验</title>
+          <rect x="528" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="528" y="93" width="92" height="52" rx="6" class="c-backend" stroke-width="1.5" fill="rgb(52, 211, 153)" fill-opacity="0.18" stroke="#059669"/>
+          <text data-node-label="" data-detail-anchor="" x="574" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">同预算排序</text>
+          <text data-detail="context" x="574" y="131" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">类别调整与分期先验</text>
+        </g>
+
+        <g id="node-metrics" data-node-id="metrics" data-node-label="评估模拟结果" tabindex="0" role="button" aria-label="聚焦评估模拟结果，翻标命中与模拟误报, 受控翻标实验" aria-pressed="false" data-node-kind="external" data-node-sublabel="翻标命中与模拟误报" data-node-context="受控翻标实验">
+          <title>评估模拟结果 · 翻标命中与模拟误报 · 受控翻标实验</title>
+          <rect x="648" y="93" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="648" y="93" width="92" height="52" rx="6" class="c-external" stroke-width="1.5" fill="rgb(148, 163, 184)" fill-opacity="0.18" stroke="#64748b"/>
+          <text data-node-label="" data-detail-anchor="" x="694" y="114" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">评估模拟结果</text>
+          <text data-detail="context" x="694" y="131" class="t-muted" font-size="7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">翻标命中与模拟误报</text>
+        </g>
+
+        <g id="node-unperturbed" data-node-id="unperturbed" data-node-label="原标审计池" tabindex="0" role="button" aria-label="聚焦原标审计池，同池保留发布标签, 未翻标对照" aria-pressed="false" data-node-kind="database" data-node-sublabel="同池保留发布标签" data-node-context="未翻标对照">
+          <title>原标审计池 · 同池保留发布标签 · 未翻标对照</title>
+          <rect x="288" y="217" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="288" y="217" width="92" height="52" rx="6" class="c-database" stroke-width="1.5" fill="rgb(167, 139, 250)" fill-opacity="0.2" stroke="#7c3aed"/>
+          <text data-node-label="" data-detail-anchor="" x="334" y="238" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">原标审计池</text>
+          <text data-detail="context" x="334" y="255" class="t-muted" font-size="8" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">同池保留发布标签</text>
+        </g>
+
+        <g id="node-unperturbed_scores" data-node-id="unperturbed_scores" data-node-label="另做折外排序" tabindex="0" role="button" aria-label="聚焦另做折外排序，采用开发集冻结规则, 未翻标对照" aria-pressed="false" data-node-kind="backend" data-node-sublabel="采用开发集冻结规则" data-node-context="未翻标对照">
+          <title>另做折外排序 · 采用开发集冻结规则 · 未翻标对照</title>
+          <rect x="408" y="217" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="408" y="217" width="92" height="52" rx="6" class="c-backend" stroke-width="1.5" fill="rgb(52, 211, 153)" fill-opacity="0.18" stroke="#059669"/>
+          <text data-node-label="" data-detail-anchor="" x="454" y="238" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">另做折外排序</text>
+          <text data-detail="context" x="454" y="255" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">采用开发集冻结规则</text>
+        </g>
+
+        <g id="node-queue_composition" data-node-id="queue_composition" data-node-label="比较队列构成" tabindex="0" role="button" aria-label="聚焦比较队列构成，重叠数及各类入队数, 未翻标对照" aria-pressed="false" data-node-kind="frontend" data-node-sublabel="重叠数及各类入队数" data-node-context="未翻标对照">
+          <title>比较队列构成 · 重叠数及各类入队数 · 未翻标对照</title>
+          <rect x="528" y="217" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="528" y="217" width="92" height="52" rx="6" class="c-frontend" stroke-width="1.5" fill="rgb(34, 211, 238)" fill-opacity="0.15" stroke="#0891b2"/>
+          <text data-node-label="" data-detail-anchor="" x="574" y="238" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">比较队列构成</text>
+          <text data-detail="context" x="574" y="255" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">重叠数及各类入队数</text>
+        </g>
+
+        <g id="node-disagreement" data-node-id="disagreement" data-node-label="记录模型分歧" tabindex="0" role="button" aria-label="聚焦记录模型分歧，分歧案例保留原标, 未翻标对照" aria-pressed="false" data-node-kind="external" data-node-sublabel="分歧案例保留原标" data-node-context="未翻标对照">
+          <title>记录模型分歧 · 分歧案例保留原标 · 未翻标对照</title>
+          <rect x="648" y="217" width="92" height="52" rx="6" class="c-mask" fill="#ffffff" stroke="none"/>
+          <rect x="648" y="217" width="92" height="52" rx="6" class="c-external" stroke-width="1.5" fill="rgb(148, 163, 184)" fill-opacity="0.18" stroke="#64748b"/>
+          <text data-node-label="" data-detail-anchor="" x="694" y="238" class="t-primary" font-size="11" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">记录模型分歧</text>
+          <text data-detail="context" x="694" y="255" class="t-muted" font-size="7.7" text-anchor="middle" fill="#64748b" font-family="Microsoft YaHei, Noto Sans SC, sans-serif">分歧案例保留原标</text>
+        </g>
+
+        <!-- Edge labels -->
+
+
+
+
+
+
+
+
+
+
+        <!-- Legend -->
+
+      </svg>
